@@ -400,6 +400,8 @@ def test_version_is_consistent():
     cli = open("cli/ratatosk.py").read()
     assert re.search(r'__version__ = "([^"]+)"', cli).group(1) == __version__
     assert f"## [{__version__}]" in open("CHANGELOG.md").read()
+    # pyproject.toml declares the version too (so tooling that reads it sees it)
+    assert re.search(r'(?m)^version = "([^"]+)"', open("pyproject.toml").read()).group(1) == __version__
 
 
 def test_health_and_config_report_version(client):

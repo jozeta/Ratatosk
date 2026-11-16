@@ -1,5 +1,5 @@
 /* Låda Glass family look (design=family in .claude-standards). Loaded after app.css: points
-   Ratatosk's variables at the Låda Glass 2.0 tokens (static/vendor/lada-glass/), which follow the same
+   Ratatosk's variables at the Låda Glass 2.2 tokens (static/vendor/lada-glass/), which follow the same
    data-theme attribute and system setting as before. The slate-steel accent fits a zero-knowledge
    tool. (:root:root:root outranks app.css's :root:not([data-theme="light"]) dark block.) */
 :root:root:root {

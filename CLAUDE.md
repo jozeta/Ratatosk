@@ -70,8 +70,8 @@ storage local/S3, audit, email, lockout), `cli/ratatosk.py`, `frontend/` (pages 
 `design=family`: every page loads `static/vendor/lada-glass/<version>/lada-glass.css` and
 `static/css/lada.css` after `app.css`. `lada.css` points Ratatosk's variables (`--paper`, `--surface`,
 `--text`, `--accent`, …) at the Låda tokens (slate-steel accent); the Bootstrap bridge isn't used,
-because Ratatosk has its own `.btn`/`.card`/`.navbar` classes. On Låda Glass 2.0 (vendored at
-`static/vendor/lada-glass/2.0.0/`, CSS only, no `lada-glass.js`), `lada.css` also gives `.card`/`.modal` the
+because Ratatosk has its own `.btn`/`.card`/`.navbar` classes. On Låda Glass 2.2 (vendored at
+`static/vendor/lada-glass/2.2.0/`, CSS only, no `lada-glass.js`), `lada.css` also gives `.card`/`.modal` the
 2.0 glass surface and `.btn-primary` the lit gradient. An admin custom theme (theme.js,
 `data-custom-theme`) still wins. After changing CSS or JS run `python -m app.integrity write`.
 

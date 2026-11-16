@@ -6,12 +6,12 @@
 
 *Formerly "SecureDrop". Renamed in 2.0 to avoid confusion with the Freedom of the Press Foundation's whistleblower platform of that name. See [CHANGELOG.md](CHANGELOG.md).*
 
-**Current version:** 2.2.0 (see [Versioning](#versioning)).
+**Current version:** 2.2.1 (see [Versioning](#versioning)).
 
-### What's new in 2.2.0
+### What's new in 2.2.1
 
-- **Låda Glass 2.0 look:** rounder corners, glass cards and dialogs with a soft top light and a clean 1 px edge, and a lit primary button, in both light and dark themes. An admin custom theme still wins.
-- **Better on phones:** the navbar wraps instead of clipping its links, and the admin toolbars no longer make the page scroll sideways.
+- **Låda Glass 2.2.0 styles:** the shared look is updated to 2.2.0 (CSS fixes only; no feature changes). An admin custom theme still wins.
+- The version is also declared in `pyproject.toml`, and a test keeps it equal to `app/version.py` and the CLI.
 
 Older changes are in [CHANGELOG.md](CHANGELOG.md).
 
@@ -27,16 +27,24 @@ Older changes are in [CHANGELOG.md](CHANGELOG.md).
 
 ## Screenshots
 
-| | |
-|---|---|
-| ![Upload page with metadata status per file](docs/screenshots/upload.png) | ![Share link with QR code after upload](docs/screenshots/share-link.png) |
-| **Upload:** files are encrypted in the browser. Each file shows whether its location and author metadata was removed. | **Share link:** the decryption key is in the part after `#`, which never reaches the server. |
-| ![Recipient's download page](docs/screenshots/download.png) | ![Encrypted text message shown to the recipient](docs/screenshots/text-message.png) |
-| **Download:** the recipient's browser checks the key, then downloads and decrypts. | **Text messages:** shown in the browser, with nothing to download. |
-| ![Request links page with received files](docs/screenshots/request-links.png) | ![Anonymous sender uploading through a request link](docs/screenshots/request-upload.png) |
-| **Request links:** anyone can send you files that only you can open. | **Sending through a request link:** no account needed. |
-| ![Admin settings](docs/screenshots/admin-settings.png) | ![About page in dark mode](docs/screenshots/about-dark.png) |
-| **Admin settings:** every policy is editable live. | **About page** (dark theme): how it works, the trust model, license and version. |
+<table>
+<tr>
+<td width="50%" valign="top"><img src="docs/screenshots/upload.png" alt="Upload page with metadata status per file"><br><b>Upload:</b> files are encrypted in the browser. Each file shows whether its location and author metadata was removed.</td>
+<td width="50%" valign="top"><img src="docs/screenshots/share-link.png" alt="Share link with QR code after upload"><br><b>Share link:</b> the decryption key is in the part after <code>#</code>, which never reaches the server.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="docs/screenshots/download.png" alt="Recipient's download page"><br><b>Download:</b> the recipient's browser checks the key, then downloads and decrypts.</td>
+<td width="50%" valign="top"><img src="docs/screenshots/text-message.png" alt="Encrypted text message shown to the recipient"><br><b>Text messages:</b> shown in the browser, with nothing to download.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="docs/screenshots/request-links.png" alt="Request links page with received files"><br><b>Request links:</b> anyone can send you files that only you can open.</td>
+<td width="50%" valign="top"><img src="docs/screenshots/request-upload.png" alt="Anonymous sender uploading through a request link"><br><b>Sending through a request link:</b> no account needed.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="docs/screenshots/admin-settings.png" alt="Admin settings"><br><b>Admin settings:</b> every policy is editable live.</td>
+<td width="50%" valign="top"><img src="docs/screenshots/about-dark.png" alt="About page in dark mode"><br><b>About page</b> (dark theme): how it works, the trust model, license and version.</td>
+</tr>
+</table>
 
 *Screenshots come from a throwaway demo instance with made-up users and files. Regenerate them with `python docs/screenshots/capture.py`.*
 
