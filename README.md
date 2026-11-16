@@ -6,9 +6,13 @@
 
 *Formerly "SecureDrop". Renamed in 2.0 to avoid confusion with the Freedom of the Press Foundation's whistleblower platform of that name. See [CHANGELOG.md](CHANGELOG.md).*
 
-**Current version:** 2.2.1 (see [Versioning](#versioning)).
+**Current version:** 2.2.2 (see [Versioning](#versioning)).
 
-### What's new in 2.2.1
+### What's new in 2.2.2
+
+- **Låda Glass 2.2.1 styles:** the shared look is updated to 2.2.1 (bug fixes only; the app's behaviour doesn't change). An admin custom theme still wins.
+
+### 2.2.1
 
 - **Låda Glass 2.2.0 styles:** the shared look is updated to 2.2.0 (CSS fixes only; no feature changes). An admin custom theme still wins.
 - The version is also declared in `pyproject.toml`, and a test keeps it equal to `app/version.py` and the CLI.

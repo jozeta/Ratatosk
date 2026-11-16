@@ -12,6 +12,14 @@ Finding IDs (e.g. SEC-001) refer to the engineering audit in `docs/AUDIT.md`.
 
 ## [Unreleased]
 
+## [2.2.2] - 2026-11-16
+
+**Release digest:** `3a31eb4214b120ede3de16b1a05f5846ba5ec3b28911d404323a63c03a337034`
+
+### Changed
+- Låda Glass 2.2.0 → 2.2.1: bug fixes only; the app's behaviour doesn't change. Vendored in
+  `frontend/static/vendor/lada-glass/2.2.1/` (replacing 2.2.0); SRI hashes refreshed.
+
 ## [2.2.1] - 2026-11-12
 
 **Release digest:** `5beaee6b1c466f6234760c50b916d1de7db51824260edfb5b7568af4c0b64f04`
