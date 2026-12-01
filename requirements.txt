@@ -7,7 +7,7 @@ uvicorn[standard]==0.54.0
 sqlalchemy==2.1.6
 alembic==1.20.1
 pydantic==2.14.2
-pydantic-settings==2.16.2
+pydantic-settings==2.16.3
 pyjwt==2.15.1  # replaces python-jose (CVE-2024-33663/33664, unmaintained)
 bcrypt==5.0.0
 python-multipart==0.0.33
