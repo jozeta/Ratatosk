@@ -12,6 +12,10 @@ Finding IDs (e.g. SEC-001) refer to the engineering audit in `docs/AUDIT.md`.
 
 ## [Unreleased]
 
+## [2.2.3] - 2026-12-22
+
+**Release digest:** `a3ae10a639bec7ae92f77569d95d887096dae7b146d119e645744fc1f70c5cd6`
+
 ### Added
 - Ratatosk has its own icon, in the browser tab and on the home screen (`frontend/static/icons/`).
 
